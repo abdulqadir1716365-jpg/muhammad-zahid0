@@ -1,0 +1,67 @@
+body{
+    padding: 20px;
+}
+.header{
+background-color: aqua;
+display: flex;
+justify-content: space-between;
+align-items: center;
+
+flex-wrap: wrap;
+margin: 200px;
+
+}
+.logo{ 
+    font-size: 24px;
+font-weight: bold;
+    color: black;
+}
+.nav-links {
+    list-style: none;
+    display: flex;
+gap: 100px;
+
+}
+
+.nav-links li a{
+    text-decoration: none;
+    color: blueviolet;
+    font-weight: bold;
+    transition:  ease;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active{
+    color: chartreuse;
+    text-decoration: underline;
+}
+
+.box1{width: 300px;
+height: 500px;
+background-color: blueviolet;
+justify-content: center;
+
+position: absolute;
+}
+
+
+.img{
+position: relative;
+bottom: 200px;
+}
+
+.h1{color: azure;
+    font-size: 40px;
+font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+position: relative;
+bottom: 200px;
+text-align: center;
+}
+
+.pera{font-size: 20px;
+font-family: 'Courier New', Courier, monospace;
+color: aliceblue;
+position: relative;
+bottom: 200px;
+text-align: center;
+}
